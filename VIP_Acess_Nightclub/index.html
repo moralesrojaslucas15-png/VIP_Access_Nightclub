@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP Access: Nightclub Bouncer</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header class="hud">
+        <div class="hud-item">
+            <span class="hud-label">Reloj</span>
+            <strong id="clock">00:00</strong>
+        </div>
+
+        <div class="hud-item">
+            <span class="hud-label">Reputación</span>
+            <div class="bar"><div id="reputation-fill" class="bar-fill"></div></div>
+            <strong id="reputation-text">100%</strong>
+        </div>
+
+        <div class="hud-item">
+            <span class="hud-label">Aforo</span>
+            <strong id="occupancy">0 / 30</strong>
+        </div>
+
+        <div class="hud-item">
+            <span class="hud-label">Caja</span>
+            <strong id="money">0 €</strong>
+        </div>
+    </header>
+
+    <div id="walkie" class="walkie">📻 Sin avisos del jefe todavía.</div>
+
+    <main class="game-area">
+        <section class="door-area">
+            <div id="event-panel" class="event-panel hidden">
+                <h2 id="event-title"></h2>
+                <p id="event-text"></p>
+                <div id="event-options" class="event-options"></div>
+            </div>
+
+            <div id="client-card" class="client-card">
+                <div id="client-face" class="client-face">🧑</div>
+                <h2 id="client-name">Cliente</h2>
+                <p id="client-look" class="client-look"></p>
+                <p id="client-dialogue" class="client-dialogue"></p>
+                <div id="stamp" class="stamp"></div>
+            </div>
+
+            <div id="feedback" class="feedback"></div>
+
+            <div id="decision-buttons" class="buttons">
+                <button id="btn-admit" class="btn admit" type="button">Admitir (D)</button>
+                <button id="btn-deny" class="btn deny" type="button">Denegar (A)</button>
+                <button id="btn-security" class="btn security" type="button">Llamar a Seguridad (S)</button>
+            </div>
+        </section>
+
+        <aside class="side-panel">
+            <button id="btn-dni" class="btn dni-button" type="button">Ver / cerrar DNI (Espacio)</button>
+
+            <div id="dni-placeholder" class="dni-placeholder">DNI guardado en el bolsillo del cliente.</div>
+
+            <div id="dni-card" class="dni-card hidden">
+                <div id="dni-face" class="dni-face"></div>
+                <div class="dni-data">
+                    <p class="dni-title">DOCUMENTO NACIONAL DE IDENTIDAD</p>
+                    <p>Nombre: <strong id="dni-name"></strong></p>
+                    <p>Nacimiento: <strong id="dni-birth"></strong></p>
+                    <p>Caduca: <strong id="dni-expiry"></strong></p>
+                </div>
+            </div>
+
+            <div class="clipboard">
+                <div class="tabs">
+                    <button id="tab-rules" class="tab active" type="button">Reglas Activas</button>
+                    <button id="tab-vip" class="tab" type="button">Lista VIP</button>
+                </div>
+                <ul id="rules-list"></ul>
+                <ul id="vip-list" class="hidden"></ul>
+            </div>
+        </aside>
+    </main>
+
+    <div id="screen-modal" class="modal">
+        <div class="modal-box">
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <button id="modal-primary" class="btn admit" type="button"></button>
+            <button id="modal-secondary" class="btn deny hidden" type="button"></button>
+        </div>
+    </div>
+
+    <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

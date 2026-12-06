@@ -1,0 +1,115 @@
+{
+    "women": {
+        "names": [
+            "Laura Pérez",
+            "Carmen Vega",
+            "Lucía Marín",
+            "Irene Campos",
+            "Sofía Ortega",
+            "Marta Ibáñez",
+            "Elena Santos",
+            "Paula Rubio"
+        ],
+        "faces": [
+            "👩",
+            "👱‍♀️",
+            "👩‍🦰",
+            "👩‍🦱",
+            "👩🏻",
+            "👩🏼",
+            "👩🏽",
+            "👩🏿"
+        ],
+        "clothes": [
+            "Vestido de fiesta",
+            "Falda y blusa",
+            "Vaqueros y top",
+            "Pantalón y blusa",
+            "Chaqueta de cuero"
+        ]
+    },
+    "men": {
+        "names": [
+            "Marcos Ruiz",
+            "Daniel Soto",
+            "Pablo Herrera",
+            "Sergio Navarro",
+            "Álvaro Gil",
+            "Hugo Cano",
+            "Raúl Prieto",
+            "Iván Molina"
+        ],
+        "faces": [
+            "👨",
+            "🧔‍♂️",
+            "👱‍♂️",
+            "👨‍🦱",
+            "👨‍🦰",
+            "👨🏻",
+            "👨🏼",
+            "👨🏽",
+            "👨🏿"
+        ],
+        "clothes": [
+            "Camisa y pantalón",
+            "Traje",
+            "Vaqueros y camiseta",
+            "Camisa y vaqueros",
+            "Chaqueta de cuero"
+        ]
+    },
+    "vipNames": [
+        {
+            "name": "Victoria Duarte",
+            "gender": "women"
+        },
+        {
+            "name": "Alejandro Montero",
+            "gender": "men"
+        },
+        {
+            "name": "Valeria Castillo",
+            "gender": "women"
+        },
+        {
+            "name": "Gael Mendoza",
+            "gender": "men"
+        },
+        {
+            "name": "Regina Salvatierra",
+            "gender": "women"
+        },
+        {
+            "name": "Bruno Falcón",
+            "gender": "men"
+        },
+        {
+            "name": "Camila Arriaga",
+            "gender": "women"
+        }
+    ],
+    "accessories": [
+        "Gorra",
+        "Gafas de sol"
+    ],
+    "dialogues": {
+        "normal": [
+            "Buenas noches, vengo con unos amigos.",
+            "¿Hay mucha cola esta noche?",
+            "Hola, ¿se puede pasar?",
+            "Llevo semanas esperando entrar aquí.",
+            "Aquí tienes mi DNI, mira todo lo que quieras.",
+            "Vengo a bailar un rato, nada más."
+        ],
+        "drunk": [
+            "Heeey... déjame paaasar, colega... *hip*",
+            "Yo solo he bebido... una... o cinco cervezas...",
+            "¿Tú sabes quién soy yo? Pues yo tampoco... *hip*"
+        ],
+        "vip": [
+            "Soy VIP, estoy en la lista. Mira, mira.",
+            "Vengo de parte de la dirección, estoy en la lista de invitados.",
+            "Nombre en la lista VIP, por favor."
+        ]
+    }
+}

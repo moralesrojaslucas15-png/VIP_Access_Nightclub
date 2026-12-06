@@ -1,0 +1,68 @@
+{
+    "config": {
+        "currentYear": 2026,
+        "nightMinutes": 270,
+        "realSeconds": 225,
+        "capacity": 30,
+        "goalMoney": 300,
+        "startReputation": 100,
+        "nextClientDelay": 700
+    },
+    "phases": [
+        {
+            "name": "Apertura",
+            "startMinute": 0,
+            "minAge": 18,
+            "bannedClothes": ["Chándal", "Chanclas"],
+            "bannedAccessories": [],
+            "vipChance": 0,
+            "problemChance": 0.35,
+            "message": "Jefe: Noche de sábado, reglas estándar. Solo +18, DNI en vigor y nada de ropa deportiva."
+        },
+        {
+            "name": "Hora Punta",
+            "startMinute": 90,
+            "minAge": 18,
+            "bannedClothes": ["Chándal", "Chanclas"],
+            "bannedAccessories": [],
+            "vipChance": 0.2,
+            "problemChance": 0.5,
+            "message": "Jefe: Hora punta. Llegan invitados VIP, mira bien la lista. Y ojo con los DNI falsos."
+        },
+        {
+            "name": "Última Hora",
+            "startMinute": 180,
+            "minAge": 21,
+            "bannedClothes": ["Chándal", "Chanclas"],
+            "bannedAccessories": ["Gorra", "Gafas de sol"],
+            "vipChance": 0.15,
+            "problemChance": 0.6,
+            "message": "¡Jefe: URGENTE! Desde ya solo +21 y prohibido entrar con gorra o gafas de sol."
+        }
+    ],
+    "reasons": {
+        "ok": "Cliente en regla.",
+        "vip": "Era un invitado VIP de la lista.",
+        "underage": "No cumple la edad mínima.",
+        "expired": "El DNI estaba caducado.",
+        "fakePhoto": "La foto del DNI no coincidía.",
+        "dress": "Vestimenta prohibida.",
+        "accessory": "Accesorio prohibido.",
+        "drunk": "Estaba demasiado borracho.",
+        "fakeVip": "Dijo ser VIP pero no estaba en la lista.",
+        "full": "El local estaba completo."
+    },
+    "outcomes": {
+        "correctAdmit": { "money": 25, "reputation": 2, "text": "Entrada correcta." },
+        "correctVip": { "money": 0, "reputation": 5, "text": "Buen trabajo con el VIP." },
+        "correctDeny": { "money": 0, "reputation": 2, "text": "Buena decisión." },
+        "correctSecurity": { "money": 0, "reputation": 4, "text": "Seguridad se encarga." },
+        "admitUnderage": { "money": -300, "reputation": -25, "text": "¡Has colado a un menor! Multa." },
+        "admitDrunk": { "money": -200, "reputation": -20, "text": "¡Pelea en el interior!" },
+        "admitInvalid": { "money": -100, "reputation": -10, "text": "Has dejado pasar a quien no debías." },
+        "deniedVip": { "money": -150, "reputation": -15, "text": "¡Has rechazado a un VIP!" },
+        "deniedValid": { "money": 0, "reputation": -5, "text": "Has rechazado a un cliente válido." },
+        "deniedDrunk": { "money": 0, "reputation": -3, "text": "Había que llamar a Seguridad." },
+        "wrongSecurity": { "money": -50, "reputation": -8, "text": "Falsa alarma, Seguridad no está contenta." }
+    }
+}

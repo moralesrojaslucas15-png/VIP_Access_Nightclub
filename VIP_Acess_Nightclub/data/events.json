@@ -1,0 +1,141 @@
+{
+    "config": {
+        "firstEventSecond": 25,
+        "minGap": 35,
+        "maxGap": 60,
+        "resistChance": 0.5
+    },
+    "events": [
+        {
+            "id": "fightInside",
+            "trigger": "random",
+            "title": "¡Pelea en la pista!",
+            "text": "Dos clientes se están pegando en mitad de la pista de baile. Hay vasos volando por todas partes.",
+            "options": [
+                {
+                    "label": "Mandar a Seguridad",
+                    "results": [
+                        { "chance": 0.75, "money": 0, "reputation": 3, "text": "Seguridad separa la pelea en un momento." },
+                        { "chance": 0.25, "money": -60, "reputation": -8, "text": "Seguridad llega tarde y se rompen varias botellas." }
+                    ]
+                },
+                {
+                    "label": "Separarlos tú mismo",
+                    "results": [
+                        { "chance": 0.5, "money": 0, "reputation": 6, "text": "Los separas tú solo y te aplauden." },
+                        { "chance": 0.5, "money": -80, "reputation": -10, "text": "Te llevas un puñetazo y se rompe el mobiliario." }
+                    ]
+                },
+                {
+                    "label": "Llamar a la policía",
+                    "results": [
+                        { "chance": 1, "money": 0, "reputation": -4, "text": "La policía lo para todo, pero el local queda mal visto." }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "drunkResists",
+            "trigger": "afterSecurity",
+            "title": "El borracho se resiste",
+            "text": "El cliente al que has echado no hace caso a Seguridad: grita, empuja y se niega a irse.",
+            "options": [
+                {
+                    "label": "Insistir con Seguridad",
+                    "results": [
+                        { "chance": 0.4, "money": 0, "reputation": 2, "text": "Entre varios consiguen sacarlo a la calle." },
+                        { "chance": 0.6, "money": -50, "reputation": -10, "text": "Hay un forcejeo y se rompe la puerta." }
+                    ]
+                },
+                {
+                    "label": "Llamar a la policía",
+                    "results": [
+                        { "chance": 1, "money": -30, "reputation": 4, "text": "La policía se lo lleva y rellenas el papeleo." }
+                    ]
+                },
+                {
+                    "label": "Dejarle pasar para evitar líos",
+                    "results": [
+                        { "chance": 1, "money": -200, "reputation": -20, "text": "Se arma una buena dentro del local." }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "bribe",
+            "trigger": "random",
+            "title": "Un soborno",
+            "text": "Un cliente sin DNI te ofrece 150 € en un sobre para colarse sin que nadie lo vea.",
+            "options": [
+                {
+                    "label": "Aceptar el dinero",
+                    "results": [
+                        { "chance": 0.6, "money": 150, "reputation": -5, "text": "Nadie te ha visto, pero no está bien." },
+                        { "chance": 0.4, "money": -200, "reputation": -20, "text": "El jefe te ha visto. Multa." }
+                    ]
+                },
+                {
+                    "label": "Rechazarlo",
+                    "results": [
+                        { "chance": 1, "money": 0, "reputation": 4, "text": "Rechazas el sobre y el jefe se entera de tu honestidad." }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "queueFight",
+            "trigger": "random",
+            "title": "Pelea en la cola",
+            "text": "Dos clientes se encaran en la cola y empiezan a empujarse.",
+            "options": [
+                {
+                    "label": "Separarlos tú",
+                    "results": [
+                        { "chance": 0.5, "money": 0, "reputation": 4, "text": "Los calmas y la cola vuelve a avanzar." },
+                        { "chance": 0.5, "money": -40, "reputation": -6, "text": "Te empujan y se arma un pequeño lío." }
+                    ]
+                },
+                {
+                    "label": "Llamar a Seguridad",
+                    "results": [
+                        { "chance": 1, "money": 0, "reputation": 2, "text": "Seguridad se los lleva a un lado." }
+                    ]
+                },
+                {
+                    "label": "Echar a los dos",
+                    "results": [
+                        { "chance": 0.7, "money": 0, "reputation": 1, "text": "Se van refunfuñando." },
+                        { "chance": 0.3, "money": -100, "reputation": -10, "text": "Uno de ellos era amigo del dueño." }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "feelingSick",
+            "trigger": "random",
+            "title": "Un cliente se marea",
+            "text": "Un cliente de la cola se sienta en el suelo, pálido, y pide ayuda.",
+            "options": [
+                {
+                    "label": "Llamar a una ambulancia",
+                    "results": [
+                        { "chance": 1, "money": 0, "reputation": 4, "text": "Llega la ambulancia y todo queda en un susto." }
+                    ]
+                },
+                {
+                    "label": "Darle agua y que descanse",
+                    "results": [
+                        { "chance": 0.7, "money": 0, "reputation": 3, "text": "Se recupera y te da las gracias." },
+                        { "chance": 0.3, "money": -50, "reputation": -10, "text": "Empeora y hay que llamar a urgencias de todas formas." }
+                    ]
+                },
+                {
+                    "label": "Decirle que se vaya a casa",
+                    "results": [
+                        { "chance": 1, "money": 0, "reputation": -12, "text": "Alguien lo graba y el vídeo se hace viral." }
+                    ]
+                }
+            ]
+        }
+    ]
+}
